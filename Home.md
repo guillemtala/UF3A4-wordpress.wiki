@@ -8,12 +8,11 @@ Una vez escogida la versión nos empezara la descarga del ejecutable de Xampp en
 ![Descarga en Chrome](https://github.com/guillemtala/UF3A4-wordpress/blob/main/2.PNG)
 
 Nos saldrá este mensaje y le daremos a OK
-
-Una vez iniciado el ejecutable le damos a Next 
+ 
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/3.PNG)
 
-
+Una vez iniciado el ejecutable le damos a Next
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/4.PNG)
 
