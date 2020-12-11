@@ -65,11 +65,11 @@ Extraemos la carpeta de Wordpress
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/15.PNG)
 
-Una vez extraída iniciaremos los dos servicios de Xampp.
+Una vez extraída iniciaremos los dos servicios de Xampp. El Apache y el Mysql.
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/16.PNG)
 
-
+Ponemos localhost en el buscador y una vez nos salga la pagina de Xampp le daremos a phpMyAdmin
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/18.PNG)
 
