@@ -81,12 +81,23 @@ Daremos todos los privilegios al Usuario
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/22.PNG)
 
+Para empezar la instalación de Wordpress pondremos en el buscador del navegador localhost/wordpress/
+Nos saldrá esta pagina y escogeremos el idioma para seguir. 
+
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/23.PNG)
+
+Nos saldrá esta pagina y pondremos los siguientes datos.
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/24.PNG)
 
+Le daremos a ejecutar instalación.
+
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/25.PNG)
 
+Ponemos los siguientes datos.
+
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/26.PNG)
+
+Le daremos a Acceder
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/27.PNG)
