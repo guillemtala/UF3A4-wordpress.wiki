@@ -47,8 +47,17 @@ Y ya tendriamos el Xampp instalado
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/12.PNG)
 
 # INSTALACIÓN DE WORDPRESS
+Aqui el manual de como descargar wordpress en local.
+Este manual esta sacado de la pagina oficial de Wordpress 
+https://wordpress.org/support/article/how-to-install-wordpress/
+
+Y los primero pasos que hay que hacer en Wordpress sacados de https://wordpress.org/support/article/first-steps-with-wordpress/
+
+Para empezar vamos a la pagina oficial de Wordpress https://es.wordpress.org/download/ y le damos al botón azul para empezar la descarga.
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/13.PNG)
+
+
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/14.PNG)
 
