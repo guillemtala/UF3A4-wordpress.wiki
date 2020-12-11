@@ -57,15 +57,19 @@ Para empezar vamos a la pagina oficial de Wordpress https://es.wordpress.org/dow
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/13.PNG)
 
-
-
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/14.PNG)
+
+Extraemos la carpeta de Wordpress
+
+![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/17.PNG)
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/15.PNG)
 
+Una vez extraída iniciaremos los dos servicios de Xampp.
+
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/16.PNG)
 
-![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/17.PNG)
+
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/18.PNG)
 
