@@ -69,15 +69,15 @@ Una vez extraída iniciaremos los dos servicios de Xampp. El Apache y el Mysql.
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/16.PNG)
 
-Ponemos localhost en el buscador y una vez nos salga la pagina de Xampp le daremos a phpMyAdmin
+Ponemos localhost en el buscador y una vez nos salga la pagina de Xampp le daremos a phpMyAdmin. Nos saldrá esta pagina así que vamos a crear la Base de Datos. Para crearla le daremos en el menú de arriba, Base de Datos
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/18.PNG)
 
-![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/19.PNG)
+En crear base de datos pondremos un nombre y le daremos a Crear
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/20.PNG)
 
-![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/21.PNG)
+Daremos todos los privilegios al Usuario
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/22.PNG)
 
