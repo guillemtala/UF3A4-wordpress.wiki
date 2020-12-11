@@ -38,7 +38,11 @@ Una vez instalado nos saltara el Firewall de Windows y le damos a permitir acces
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/10.PNG)
 
+Le damos a Finish
+
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/11.PNG)
+
+Y ya tendriamos el Xampp instalado
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/12.PNG)
 
