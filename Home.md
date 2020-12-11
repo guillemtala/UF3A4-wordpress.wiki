@@ -24,11 +24,17 @@ Escogemos el idioma y le damos a Next.
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/6.PNG)
 
+Le damos a Next
+
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/7.PNG)
+
+Le damos a Next para que empiece la instalación.
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/8.PNG)
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/9.PNG)
+
+Una vez instalado nos saltara el Firewall de Windows y le damos a permitir acceso. 
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/10.PNG)
 
