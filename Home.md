@@ -20,6 +20,8 @@ Seleccionamos la carpeta donde se va a descargar el Xampp y le damos a Next.
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/5.PNG)
 
+Escogemos el idioma y le damos a Next.
+
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/6.PNG)
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/7.PNG)
