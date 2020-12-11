@@ -16,6 +16,8 @@ Una vez iniciado el ejecutable le damos a Next
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/4.PNG)
 
+Seleccionamos la carpeta donde se va a descargar el Xampp y le damos a Next.
+
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/5.PNG)
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/6.PNG)
