@@ -46,6 +46,8 @@ Y ya tendriamos el Xampp instalado
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/12.PNG)
 
+# INSTALACIÓN DE WORDPRESS
+
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/13.PNG)
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/14.PNG)
