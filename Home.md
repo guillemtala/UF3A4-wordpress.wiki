@@ -1,5 +1,9 @@
 
 ## Requerimentos básicos para intalar un gestor de contenidos.
+
+* Una opción sería crearlo en local sobre un servidor XAMPP o LAMPP y posteriormente subirlo a un hosting .
+
+* Otra opción que ha tenido mucho éxito es hacer uso de algunas empresas de hosting que ya proveen  una lista de CMS a instalar (Wordpress, Joomla) facilitándote el proceso. Ejemplo de estas empresas de hosting sería hostinger ,   1&1 o cdmon.Por ejemplo, una de las ventajas de estas empresas es que ofrece en un solo clic, desde tu panel de control la posibilidad de  instalar tus aplicaciones preferidas, para configurar y publicar tu web de forma fácil y rápida.  Incluso te permiten mediante una demo online probar dichas CMS
 ## INSTALACIÓN XAMPP
 
 
