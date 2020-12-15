@@ -129,6 +129,15 @@ Para entrar a la parte del Front end de Wordpress pondremos la siguiente ruta (h
 ## Database
 Es un programa de ordenador cuyo propósito es insertar y consultar información de una base de datos.
 
-Para entrar al Database de Wordpress hay que poner en el navegador la siguiente ruta (http://localhost/phpmyadmin/)
+Para entrar al Database de Wordpress hay que poner en el navegador la siguiente ruta (http://localhost/phpmyadmin/server_databases.php)
 ## HTDOCS
-Es en esta carpeta donde guardaremos todos los archivos y sitios que hagamos utilizando PHP. La ruta es "xampp/htdocs"
+Es en esta carpeta donde guardaremos todos los archivos y sitios que hagamos utilizando PHP. La ruta es "/xampp/htdocs"
+## PHP
+PHP es un lenguaje de programación y scripting de código abierto para servidores que es usado primeramente para desarrollo web. La mayor parte del software de Wordpress esta escrito en PHP
+## phpMyAdmin
+Es la parte de administración y manejo de las bases de datos de las cuales están las de Wordpress. Para entrar la ruta es (http://localhost/phpmyadmin/)
+## Role
+Los roles de WordPress son las capacidades o permisos que tiene cada perfil de usuario en este CMS. De esta manera, podrás crear diferentes perfiles de usuario en tu web de manera que no todos tengan las mismas capacidades.
+## Web server 
+Un servidor web o servidor HTTP es un programa informático que procesa una aplicación del lado del servidor, realizando conexiones bidireccionales o unidireccionales y síncronas o asíncronas con el cliente y generando o cediendo una respuesta en cualquier lenguaje o aplicación del lado del cliente.
+
