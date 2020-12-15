@@ -1,4 +1,12 @@
-# INSTALACIÓN XAMPP 
+
+## Requerimentos básicos para intalar un gestor de contenidos.
+## INSTALACIÓN XAMPP
+
+
+
+
+
+ 
 Para empezar iremos al siguiente enlace para descargar Xampp https://www.apachefriends.org/download.html
 
 ![Sitio de descarga Xampp](https://github.com/guillemtala/UF3A4-wordpress/blob/main/1.PNG)
@@ -46,7 +54,7 @@ Y ya tendriamos el Xampp instalado
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/12.PNG)
 
-# INSTALACIÓN DE WORDPRESS
+## INSTALACIÓN DE WORDPRESS
 Aqui el manual de como descargar wordpress en local.
 Este manual esta sacado de la pagina oficial de Wordpress 
 https://wordpress.org/support/article/how-to-install-wordpress/
