@@ -130,3 +130,5 @@ Para entrar a la parte del Front end de Wordpress pondremos la siguiente ruta (h
 Es un programa de ordenador cuyo propósito es insertar y consultar información de una base de datos.
 
 Para entrar al Database de Wordpress hay que poner en el navegador la siguiente ruta (http://localhost/phpmyadmin/)
+## HTDOCS
+Es en esta carpeta donde guardaremos todos los archivos y sitios que hagamos utilizando PHP. La ruta es "xampp/htdocs"
