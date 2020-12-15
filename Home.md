@@ -124,4 +124,9 @@ Es la parte de la app que el usuario final no puede ver. Su función es acceder 
 Para entrar a la parte Back end de Wordpress pondremos la siguiente ruta en el buscador (http://localhost/wordpress/wp-admin/). Al poner la ruta nos ira al Back end pero antes tendremos que poner el nombre de usuario y la contraseña para poder acceder.
 ## Front end
 Es la parte de una aplicación que interactúa con los usuarios, es conocida como el lado del cliente.
+
 Para entrar a la parte del Front end de Wordpress pondremos la siguiente ruta (http://localhost/wordpress/)
+## Database
+Es un programa de ordenador cuyo propósito es insertar y consultar información de una base de datos.
+
+Para entrar al Database de Wordpress hay que poner en el navegador la siguiente ruta (http://localhost/phpmyadmin/)
