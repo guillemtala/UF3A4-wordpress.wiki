@@ -108,3 +108,7 @@ Ponemos los siguientes datos.
 Le daremos a Acceder
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/27.PNG)
+
+## Versiones de Xampp(PHP, MySQL, Apache), Wordpress y sistema operativo donde se descarga.
+* Versión de Xampp: 7.2.34 / PHP 7.2.34. Se puede descargar en Sistemas Operativos como Windows, Liunx o MacOS
+* Versión de Wordpress: 5.6. Se puede descargar en Windows, Linux o MacOS
