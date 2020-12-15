@@ -140,4 +140,6 @@ Es la parte de administración y manejo de las bases de datos de las cuales est�
 Los roles de WordPress son las capacidades o permisos que tiene cada perfil de usuario en este CMS. De esta manera, podrás crear diferentes perfiles de usuario en tu web de manera que no todos tengan las mismas capacidades.
 ## Web server 
 Un servidor web o servidor HTTP es un programa informático que procesa una aplicación del lado del servidor, realizando conexiones bidireccionales o unidireccionales y síncronas o asíncronas con el cliente y generando o cediendo una respuesta en cualquier lenguaje o aplicación del lado del cliente.
+## Widget, Wordpress Widget
+Los widgets te permiten añadir bloques de texto, imágenes, enlaces, menús y demás contenido en la web de una manera rápida y fácil de editar. Los widgets se gestionan desde el menú de WordPress Apariencia > Widgets.
 
