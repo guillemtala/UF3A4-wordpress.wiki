@@ -1,9 +1,5 @@
 
-## Requerimentos básicos para intalar un gestor de contenidos.
 
-* Una opción sería crearlo en local sobre un servidor XAMPP o LAMPP y posteriormente subirlo a un hosting .
-
-* Otra opción que ha tenido mucho éxito es hacer uso de algunas empresas de hosting que ya proveen  una lista de CMS a instalar (Wordpress, Joomla) facilitándote el proceso. Ejemplo de estas empresas de hosting sería hostinger ,   1&1 o cdmon.Por ejemplo, una de las ventajas de estas empresas es que ofrece en un solo clic, desde tu panel de control la posibilidad de  instalar tus aplicaciones preferidas, para configurar y publicar tu web de forma fácil y rápida.  Incluso te permiten mediante una demo online probar dichas CMS
 ## INSTALACIÓN XAMPP
 
 Para empezar iremos al siguiente enlace para descargar Xampp https://www.apachefriends.org/download.html
@@ -109,6 +105,16 @@ Le daremos a Acceder
 
 ![](https://github.com/guillemtala/UF3A4-wordpress/blob/main/27.PNG)
 
+## Requerimentos básicos para intalar un gestor de contenidos.
+
+* Una opción sería crearlo en local sobre un servidor XAMPP o LAMPP y posteriormente subirlo a un hosting .
+
+* Otra opción que ha tenido mucho éxito es hacer uso de algunas empresas de hosting que ya proveen  una lista de CMS a instalar (Wordpress, Joomla) facilitándote el proceso. Ejemplo de estas empresas de hosting sería hostinger ,   1&1 o cdmon.Por ejemplo, una de las ventajas de estas empresas es que ofrece en un solo clic, desde tu panel de control la posibilidad de  instalar tus aplicaciones preferidas, para configurar y publicar tu web de forma fácil y rápida.  Incluso te permiten mediante una demo online probar dichas CMS
+
 ## Versiones de Xampp(PHP, MySQL, Apache), Wordpress y sistema operativo donde se descarga.
 * Versión de Xampp: 7.2.34 / PHP 7.2.34. Se puede descargar en Sistemas Operativos como Windows, Liunx o MacOS
 * Versión de Wordpress: 5.6. Se puede descargar en Windows, Linux o MacOS
+# GLOSSARIO
+## Back end
+Es la parte de la app que el usuario final no puede ver. Su función es acceder a la información que se solicita, a través de la app, para luego combinarla y devolverla al usuario final.
+Para entrar a la parte Back end de Wordpress pondremos la siguinte ruta en el buscador (http://localhost/wordpress/wp-admin/)
