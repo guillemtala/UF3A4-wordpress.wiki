@@ -109,12 +109,19 @@ Le daremos a Acceder
 
 * Una opción sería crearlo en local sobre un servidor XAMPP o LAMPP y posteriormente subirlo a un hosting .
 
-* Otra opción que ha tenido mucho éxito es hacer uso de algunas empresas de hosting que ya proveen  una lista de CMS a instalar (Wordpress, Joomla) facilitándote el proceso. Ejemplo de estas empresas de hosting sería hostinger ,   1&1 o cdmon.Por ejemplo, una de las ventajas de estas empresas es que ofrece en un solo clic, desde tu panel de control la posibilidad de  instalar tus aplicaciones preferidas, para configurar y publicar tu web de forma fácil y rápida.  Incluso te permiten mediante una demo online probar dichas CMS
+* Otra opción que ha tenido mucho éxito es hacer uso de algunas empresas de hosting que ya proveen  una lista de CMS a instalar (Wordpress, Joomla) facilitándote el proceso. Ejemplo de estas empresas de hosting sería hostinger ,   1&1 o cdmon. Por ejemplo, una de las ventajas de estas empresas es que ofrece en un solo clic, desde tu panel de control la posibilidad de  instalar tus aplicaciones preferidas, para configurar y publicar tu web de forma fácil y rápida.  Incluso te permiten mediante una demo online probar dichas CMS
 
 ## Versiones de Xampp(PHP, MySQL, Apache), Wordpress y sistema operativo donde se descarga.
 * Versión de Xampp: 7.2.34 / PHP 7.2.34. Se puede descargar en Sistemas Operativos como Windows, Liunx o MacOS
+* Versión de PHP: 7.4.13
+* Versión Apache: Apache/2.4.46 (Win64)
+* Versión mysqlnd: 7.4.13
 * Versión de Wordpress: 5.6. Se puede descargar en Windows, Linux o MacOS
 # GLOSSARIO
 ## Back end
 Es la parte de la app que el usuario final no puede ver. Su función es acceder a la información que se solicita, a través de la app, para luego combinarla y devolverla al usuario final.
-Para entrar a la parte Back end de Wordpress pondremos la siguinte ruta en el buscador (http://localhost/wordpress/wp-admin/)
+
+Para entrar a la parte Back end de Wordpress pondremos la siguiente ruta en el buscador (http://localhost/wordpress/wp-admin/). Al poner la ruta nos ira al Back end pero antes tendremos que poner el nombre de usuario y la contraseña para poder acceder.
+## Front end
+Es la parte de una aplicación que interactúa con los usuarios, es conocida como el lado del cliente.
+Para entrar a la parte del Front end de Wordpress pondremos la siguiente ruta (http://localhost/wordpress/)
